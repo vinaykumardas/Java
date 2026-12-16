@@ -1,4 +1,4 @@
-Day 1 – Question 2/5
+/* Day 1 – Question 2/5
 Basic Level
 Find the Largest of Two Numbers
 Question: Write pseudocode to find the largest number between two given numbers.
@@ -20,7 +20,7 @@ Hint:
 5. Stop.
 
 
-  Pseudocode :
+  Pseudocode :    */
 
   START
 INPUT a, b
